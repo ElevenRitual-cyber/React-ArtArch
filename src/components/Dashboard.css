@@ -1,0 +1,49 @@
+.dashboard{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    box-sizing: border-box;
+    gap: 65px;
+    
+}
+.dashboard div:first-child{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+/* Grid Handling */
+.row1{
+    height: 250px;
+}
+.row2{
+    height: 200px;
+    /* background-color: aqua; */
+}
+.row3{
+    height: 150px;
+    /* background-color: brown; */
+}
+/* direct child selector */
+.dashboard >div{
+    border: 1px solid black;
+}
+/* Grid Handling */
+
+.dheader{
+    display: flex;
+    border-bottom: 1px solid black;
+   
+}
+.dheader >div{
+    border-right: 1px solid black;
+    padding: 8px;
+}
+.dheader > div:last-child{
+    border-right: none;
+}
+
+.dheader :nth-child(2){
+    flex: 1;
+}
+.cardcontent{
+    height: 85%;
+    overflow:scroll;
+}

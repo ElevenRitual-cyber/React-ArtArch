@@ -1,0 +1,61 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    justify-content: flex-start;
+    
+}
+.header div:first-child{
+    background: radial-gradient(circle, white 20%,black 21%);
+    width: 70px;    
+}
+.header div:first-child:hover{
+    /* white expands and takes over */
+  background: white;
+  
+}
+
+.header div{
+    height: 60px;  
+}
+.header div:last-child{
+    flex: 1;
+    background-color: aqua;
+    box-sizing: border-box;
+    padding: 20px;
+
+}
+.section{
+    display: flex;
+    /* flex-direction: column; */
+}
+.content{
+    flex: 1;
+   padding: 50px;
+   
+}
+svg{
+    height: 40px;
+    width: 40px;
+    stroke-width: 0.7;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 68px;
+    border: 1px solid white;
+    height: 100vh;
+    padding-top: 20px;
+    background-color: white;
+}
+.sidebar div{
+    box-sizing: border-box;
+    border-bottom:1px solid black;
+    width: 100%;
+    padding-left: 13px;
+    
+}
