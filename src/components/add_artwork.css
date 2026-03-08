@@ -1,0 +1,83 @@
+.addartwork{
+    text-transform: capitalize;
+    display: flex;
+    flex-direction: column;
+}
+.addartwork input:hover:not(input[type="file"]){
+    box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, 0.299);
+}
+.formrow{
+    display: flex;
+    flex-direction: row;
+    gap: 240px;
+}
+.formcol{
+    width: auto;
+}
+.formData{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    margin: 10px;
+}
+.formheader{
+    width: 100%;
+    font-size: 25px;
+    border-bottom: 1px solid black;
+    
+}
+#dims{
+    display: flex;
+   align-items: center;
+}
+#dims input[type="text"]{
+    margin-right: 25px;
+    
+}
+#dims input[type="number"]{
+    width: 50px;
+    
+}
+#dims select{
+    margin-left: 5px;
+    
+}
+input{
+    height: 30px;
+}
+.formfooter{
+    border: 2px dashed rgba(0, 0, 0, 0.491);
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.formfooter_input p{
+    font-size: 30px;
+}
+.footertitle{
+    font-size: 30px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.667);
+    margin-bottom: 15px;
+}
+#line{
+   
+    height: auto;
+    border: 1px solid rgba(0, 0, 0, 0.523);
+    margin-top: 1%;
+}
+#artworkcreate{
+    align-self: flex-end;
+
+}
+#artworkcreate button{
+    height: 35px;
+    margin-top: 10px;
+}
+#artworkcreate button:hover{
+    background-color: black;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.384);
+    color: white;
+    border: 0;
+}

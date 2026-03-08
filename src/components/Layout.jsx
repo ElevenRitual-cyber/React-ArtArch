@@ -1,5 +1,6 @@
 import "./Layout.css";
 import DashBoard from "./Dashboard";
+import { Outlet } from "react-router-dom";
 export default function Layout(){
     return(
         <>
@@ -36,7 +37,7 @@ export default function Layout(){
 
             </div>
             <div className="content">
-              <DashBoard />
+              <Outlet />
             </div>
            </div>
         </>
