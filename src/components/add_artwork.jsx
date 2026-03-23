@@ -1,9 +1,29 @@
 import "./add_artwork.css";
+import { useRef } from "react";
+import {save} from "../database";
 
-export default function AddArtwork() {
+export default function AddArtwork(type="artworks") {
+    const fromdata=useRef(null);
+    function saveData(e){
+        e.preventDefault();
+        const form=fromdata.current;
+        const data={
+            "title":form.title.value,
+            "artworkType":form.artworkType.value,
+            "width":form.width.value,
+            "height":form.height.value,
+            "artworkCategory":form.artworkCategory.value,
+            "medium":form.medium.value,
+            "yearcreated":form.yearCreated.value,
+            // "article":form.article.files[0]
+        }
+        save(data,type);
+        
+
+    }
     return (
         <>
-            <form className="addartwork">
+            <form className="addartwork" ref={fromdata}>
                 <div className="formheader">Art Work information</div>
 
                 <div className="formrow">
@@ -22,7 +42,7 @@ export default function AddArtwork() {
                         <div className="formData">
                             <label htmlFor="dimensions">Dimensions</label>
                             <span id="dims">
-                                <input type="text" id="dimensionsLabel" />
+                                {/* <input type="text" id="dimensionsLabel" /> */}
                                 <input type="number" id="width" />
                                 *
                                 <input type="number" id="height" />
@@ -60,11 +80,11 @@ export default function AddArtwork() {
                     
                     <div className="formfooter_input">
                         <p>Drag and Drop your file here</p>
-                        <input type="file"  placeholder="dfs"/>
+                        <input type="file"   name="article" accept="image/*" />
                     </div>
                 </div>
                 <div id="artworkcreate">
-                        <button type="submit" >Add Artwork</button>
+                        <button type="submit" onClick={saveData}>Add Artwork</button>
                 </div>
                 
             </form>

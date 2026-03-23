@@ -1,0 +1,16 @@
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+}
+.form{
+    border: 1px solid black;
+    padding: 20px;
+}
+.row p{
+    margin-bottom: -2px;
+}
+#modelSubmit{
+    margin-top: 12px;
+}
