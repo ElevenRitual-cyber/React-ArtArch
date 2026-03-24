@@ -4,6 +4,7 @@ import { Routes, Route } from "react-router-dom";
 import AddArtwork from "./components/add_artwork";
 import DashBoard from "./components/Dashboard";
 import ModelForm from "./components/ModalForm";
+import Catalog from "./components/catalog";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
                
         <Route path="add_artwork/" element={<AddArtwork/>} />
         <Route path="mode/" element={<ModelForm />} />
+        <Route path="/catalog" element={<Catalog/>} />
 
         </Route>
       </Routes>
